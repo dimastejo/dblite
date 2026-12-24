@@ -1,8 +1,16 @@
 # DB Lite
 
-A lightweight, **HeidiSQL-inspired** desktop database client for macOS built with **Tauri v2**, **React**, and **Rust (`sqlx`)**.
+A lightweight, desktop database client for macOS built with **Tauri v2**, **React**, and **Rust (`sqlx`)**.
 
 Designed to feel like a native desktop tool—full-viewport split panes, resizable sidebars, dense data grids, persistent multi-server connections, and zero browser bloat.
+
+### Screenshots
+
+**Light Mode**
+![DB Lite — Light Mode](docs/screenshot-light.png)
+
+**Dark Mode**
+![DB Lite — Dark Mode](docs/screenshot-dark.png)
 
 ## Features
 
