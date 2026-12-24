@@ -1,0 +1,147 @@
+:root {
+  color-scheme: light;
+  --font-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  /* Desktop Light Theme (Default: crisp macOS / HeidiSQL feel) */
+  --bg-app: #ececec;
+  --bg-toolbar: #f3f3f3;
+  --bg-sidebar: #f6f6f6;
+  --bg-panel: #ffffff;
+  --bg-panel-alt: #f8f9fa;
+  --bg-header: #f1f2f4;
+  --bg-hover: #e6e9ef;
+  --bg-selected: #0066cc;
+  --bg-selected-soft: rgba(0, 102, 204, 0.12);
+  --bg-input: #ffffff;
+  --bg-modal: #f6f6f6;
+  --bg-log: #fafafa;
+
+  --border-subtle: #dcdcdc;
+  --border-strong: #c4c4c4;
+  --border-focus: #0066cc;
+
+  --text-primary: #1d1d1f;
+  --text-secondary: #5c5c66;
+  --text-muted: #86868b;
+  --text-selected: #ffffff;
+
+  --accent: #0066cc;
+  --accent-hover: #0055b3;
+  --green: #1e8e3e;
+  --amber: #b06000;
+  --red: #c5221f;
+  --purple: #7b1fa2;
+  --cyan: #007b83;
+
+  --scrollbar-thumb: rgba(0, 0, 0, 0.18);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.32);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-app: #1e1f22;
+  --bg-toolbar: #2b2d30;
+  --bg-sidebar: #25262a;
+  --bg-panel: #1e1f22;
+  --bg-panel-alt: #24262a;
+  --bg-header: #2b2d30;
+  --bg-hover: #32343a;
+  --bg-selected: #265ea8;
+  --bg-selected-soft: rgba(76, 139, 245, 0.2);
+  --bg-input: #1a1b1e;
+  --bg-modal: #2b2d30;
+  --bg-log: #191a1d;
+
+  --border-subtle: #35373d;
+  --border-strong: #464952;
+  --border-focus: #4c8bf5;
+
+  --text-primary: #dfe1e5;
+  --text-secondary: #a4a8b0;
+  --text-muted: #6f737a;
+  --text-selected: #ffffff;
+
+  --accent: #4c8bf5;
+  --accent-hover: #3b78e7;
+  --green: #57a64a;
+  --amber: #d99b43;
+  --red: #e06c75;
+  --purple: #c678dd;
+  --cyan: #56b6c2;
+
+  --scrollbar-thumb: rgba(255, 255, 255, 0.16);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.28);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-primary);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* Native-looking thin scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 5px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.selectable {
+  user-select: text;
+}
